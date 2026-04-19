@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "containerName": "openclaw-sbx-agent-main-f331f052",
+      "backendId": "docker",
+      "runtimeLabel": "openclaw-sbx-agent-main-f331f052",
+      "sessionKey": "agent:main",
+      "createdAtMs": 1776611744061,
+      "lastUsedAtMs": 1776613293782,
+      "image": "openclaw-sandbox:bookworm-slim",
+      "configLabelKind": "Image",
+      "configHash": "cea96247de3abf5a5117639665b4064d65004f9c12ef0c7bb057cb01fe889f63"
+    }
+  ]
+}

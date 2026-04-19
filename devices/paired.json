@@ -1,0 +1,81 @@
+{
+  "1a001df1b9b265c4d0c2426f48e7c133937398a9c66b0635a33b89c76c376e23": {
+    "approvedAtMs": 1776608673539,
+    "approvedScopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "clientId": "cli",
+    "clientMode": "probe",
+    "createdAtMs": 1776608673539,
+    "deviceId": "1a001df1b9b265c4d0c2426f48e7c133937398a9c66b0635a33b89c76c376e23",
+    "platform": "win32",
+    "publicKey": "kb_wluKTWGFlVc0liTO6Uus-pFospwYJiPuRNRoEr5M",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "createdAtMs": 1776608673539,
+        "role": "operator",
+        "scopes": [
+          "operator.read",
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "token": "Fh0-n23byrv5HY2ubxCoFW2hMMVoPHRwUVL9i1jLzr4"
+      }
+    }
+  },
+  "68e37b37ea182d02b89a5fdf1748a7c9fa5e23bccd2f08a20c224667cc3567f5": {
+    "deviceId": "68e37b37ea182d02b89a5fdf1748a7c9fa5e23bccd2f08a20c224667cc3567f5",
+    "publicKey": "sKLUiERIksfFASFgHfyxZs8o2i5UqonoJPiVsEi7BAE",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "YUheOiC1Jxs8qC0xevdQMLD3heiNpKeTTREuzmUtjqg",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1776610478677
+      }
+    },
+    "createdAtMs": 1776610478677,
+    "approvedAtMs": 1776610478677
+  }
+}

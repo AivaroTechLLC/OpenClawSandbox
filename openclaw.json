@@ -1,0 +1,119 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/qwen3:14b"
+      },
+      "sandbox": {
+        "mode": "all"
+      },
+      "memorySearch": {
+        "enabled": false
+      },
+      "workspace": "C:\\Users\\jbdig\\.openclaw\\workspace"
+    }
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "6b94cd287cdd0bb842b8d6c27f69831b2acfcba04dbe908e"
+    },
+    "bind": "loopback",
+    "mode": "local",
+    "port": 18789,
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "meta": {
+    "lastTouchedAt": "2026-04-19T15:33:04.412Z",
+    "lastTouchedVersion": "2026.4.15"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "ollama": {
+        "api": "ollama",
+        "apiKey": "OLLAMA_API_KEY",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          {
+            "contextWindow": 40960,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "qwen3:14b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 4096,
+            "name": "qwen3:14b",
+            "reasoning": false
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "allow": [
+      "openclaw-web-search"
+    ],
+    "deny": [
+      "memory-core",
+      "memory-lancedb"
+    ],
+    "slots": {
+      "memory": "none"
+    },
+    "entries": {
+      "openclaw-web-search": {
+        "enabled": false
+      }
+    },
+    "installs": {
+      "openclaw-web-search": {
+        "installPath": "C:\\Users\\jbdig\\.openclaw\\extensions\\openclaw-web-search",
+        "source": "npm",
+        "spec": "@ollama/openclaw-web-search@0.2.2",
+        "version": "0.2.2",
+        "resolvedName": "@ollama/openclaw-web-search",
+        "resolvedVersion": "0.2.2",
+        "resolvedSpec": "@ollama/openclaw-web-search@0.2.2",
+        "integrity": "sha512-h0D3z36BH0ZDN2a9toAwO/1F2dLLpE0zkC3DgRHhA4kfO9d9eomXhmdmPKWtS612DasOX2Gla8hWWxScnfK1Ug==",
+        "shasum": "c10cc9adbad7dfc181758873ebda304d54b12bf1",
+        "resolvedAt": "2026-04-19T15:02:18.431Z",
+        "installedAt": "2026-04-19T15:02:18.554Z"
+      }
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "minimal",
+    "alsoAllow": [
+      "exec"
+    ],
+    "exec": {
+      "target": "gateway"
+    },
+    "web": {
+      "fetch": {
+        "enabled": false
+      },
+      "search": {
+        "enabled": false
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-04-19T14:22:44.772Z",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local",
+    "lastRunVersion": "2026.4.15"
+  }
+}

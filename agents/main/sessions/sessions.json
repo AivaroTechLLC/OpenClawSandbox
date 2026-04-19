@@ -1,0 +1,907 @@
+{
+  "agent:main:main": {
+    "sessionId": "531e5942-f531-4094-925c-c6408718afb9",
+    "updatedAt": 1776613349239,
+    "systemSent": true,
+    "abortedLastRun": false,
+    "authProfileOverride": "ollama:default",
+    "authProfileOverrideSource": "auto",
+    "authProfileOverrideCompactionCount": 0,
+    "chatType": "direct",
+    "deliveryContext": {
+      "channel": "webchat"
+    },
+    "lastChannel": "webchat",
+    "origin": {
+      "label": "openclaw-tui",
+      "provider": "webchat",
+      "surface": "webchat",
+      "chatType": "direct"
+    },
+    "sessionFile": "C:\\Users\\jbdig\\.openclaw\\agents\\main\\sessions\\531e5942-f531-4094-925c-c6408718afb9.jsonl",
+    "compactionCount": 0,
+    "skillsSnapshot": {
+      "prompt": "⚠️ Skills catalog using compact format (descriptions omitted). Run `openclaw skills check` to audit.\n\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its name.\nWhen a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.\n\n<available_skills>\n  <skill>\n    <name>appinsights-instrumentation</name>\n    <location>~/.agents\\skills\\appinsights-instrumentation\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-ai</name>\n    <location>~/.agents\\skills\\azure-ai\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-aigateway</name>\n    <location>~/.agents\\skills\\azure-aigateway\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-cloud-migrate</name>\n    <location>~/.agents\\skills\\azure-cloud-migrate\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-compliance</name>\n    <location>~/.agents\\skills\\azure-compliance\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-compute</name>\n    <location>~/.agents\\skills\\azure-compute\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-cost</name>\n    <location>~/.agents\\skills\\azure-cost\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-deploy</name>\n    <location>~/.agents\\skills\\azure-deploy\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-diagnostics</name>\n    <location>~/.agents\\skills\\azure-diagnostics\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-enterprise-infra-planner</name>\n    <location>~/.agents\\skills\\azure-enterprise-infra-planner\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-hosted-copilot-sdk</name>\n    <location>~/.agents\\skills\\azure-hosted-copilot-sdk\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-kubernetes</name>\n    <location>~/.agents\\skills\\azure-kubernetes\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-kusto</name>\n    <location>~/.agents\\skills\\azure-kusto\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-messaging</name>\n    <location>~/.agents\\skills\\azure-messaging\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-postgres</name>\n    <location>~/.agents\\skills\\azure-postgres\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-prepare</name>\n    <location>~/.agents\\skills\\azure-prepare\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-quotas</name>\n    <location>~/.agents\\skills\\azure-quotas\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-rbac</name>\n    <location>~/.agents\\skills\\azure-rbac\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-resource-lookup</name>\n    <location>~/.agents\\skills\\azure-resource-lookup\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-resource-visualizer</name>\n    <location>~/.agents\\skills\\azure-resource-visualizer\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-storage</name>\n    <location>~/.agents\\skills\\azure-storage\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-upgrade</name>\n    <location>~/.agents\\skills\\azure-upgrade\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>azure-validate</name>\n    <location>~/.agents\\skills\\azure-validate\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coding-agent</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\coding-agent\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>entra-app-registration</name>\n    <location>~/.agents\\skills\\entra-app-registration\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>gh-issues</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\gh-issues\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>github</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\github\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>healthcheck</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\healthcheck\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>microsoft-foundry</name>\n    <location>~/.agents\\skills\\microsoft-foundry\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>node-connect</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\node-connect\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\skill-creator\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>taskflow</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>taskflow-inbox-triage</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow-inbox-triage\\SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <location>~/AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\weather\\SKILL.md</location>\n  </skill>\n</available_skills>",
+      "skills": [
+        {
+          "name": "appinsights-instrumentation"
+        },
+        {
+          "name": "azure-ai"
+        },
+        {
+          "name": "azure-aigateway"
+        },
+        {
+          "name": "azure-cloud-migrate"
+        },
+        {
+          "name": "azure-compliance"
+        },
+        {
+          "name": "azure-compute"
+        },
+        {
+          "name": "azure-cost"
+        },
+        {
+          "name": "azure-deploy"
+        },
+        {
+          "name": "azure-diagnostics"
+        },
+        {
+          "name": "azure-enterprise-infra-planner"
+        },
+        {
+          "name": "azure-hosted-copilot-sdk"
+        },
+        {
+          "name": "azure-kubernetes"
+        },
+        {
+          "name": "azure-kusto"
+        },
+        {
+          "name": "azure-messaging"
+        },
+        {
+          "name": "azure-postgres"
+        },
+        {
+          "name": "azure-prepare"
+        },
+        {
+          "name": "azure-quotas"
+        },
+        {
+          "name": "azure-rbac"
+        },
+        {
+          "name": "azure-resource-lookup"
+        },
+        {
+          "name": "azure-resource-visualizer"
+        },
+        {
+          "name": "azure-storage"
+        },
+        {
+          "name": "azure-upgrade"
+        },
+        {
+          "name": "azure-validate"
+        },
+        {
+          "name": "coding-agent",
+          "requiredEnv": []
+        },
+        {
+          "name": "entra-app-registration"
+        },
+        {
+          "name": "gh-issues",
+          "primaryEnv": "GH_TOKEN",
+          "requiredEnv": []
+        },
+        {
+          "name": "github",
+          "requiredEnv": []
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "microsoft-foundry"
+        },
+        {
+          "name": "node-connect"
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "taskflow"
+        },
+        {
+          "name": "taskflow-inbox-triage"
+        },
+        {
+          "name": "weather",
+          "requiredEnv": []
+        }
+      ],
+      "resolvedSkills": [
+        {
+          "name": "appinsights-instrumentation",
+          "description": "Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and configuration references. WHEN: how to instrument app, App Insights SDK, telemetry patterns, what is App Insights, Application Insights guidance, instrumentation examples, APM best practices.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\appinsights-instrumentation\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\appinsights-instrumentation",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\appinsights-instrumentation\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\appinsights-instrumentation"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-ai",
+          "description": "Use for Azure AI: Search, Speech, OpenAI, Document Intelligence. Helps with search, vector/hybrid search, speech-to-text, text-to-speech, transcription, OCR. WHEN: AI Search, query search, vector search, hybrid search, semantic search, speech-to-text, text-to-speech, transcribe, OCR, convert text to speech.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-ai\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-ai",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-ai\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-ai"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-aigateway",
+          "description": "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balancing, AI model governance, MCP rate limiting, jailbreak detection, add Azure OpenAI backend, add AI Foundry model, test AI gateway, LLM policies, configure AI backend, token metrics, AI cost control, convert API to MCP, import OpenAPI to gateway.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-aigateway\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-aigateway",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-aigateway\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-aigateway"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-cloud-migrate",
+          "description": "Assess and migrate cross-cloud workloads to Azure with migration reports and code conversion. Supports AWS Lambda→Functions and GCP Cloud Run→Container Apps. WHEN: migrate Lambda to Azure Functions, migrate AWS to Azure, Lambda migration assessment, convert serverless to Azure, migration readiness report, migrate from AWS, migrate from GCP, Cloud Run to Container Apps, Cloud Run migration assessment.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-cloud-migrate\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-cloud-migrate",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-cloud-migrate\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-cloud-migrate"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-compliance",
+          "description": "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance validation, and security posture checks. WHEN: compliance scan, security audit, BEFORE running azqr (compliance cli tool), Azure best practices, Key Vault expiration check, expired certificates, expiring secrets, orphaned resources, compliance assessment.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-compliance\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-compliance",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-compliance\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-compliance"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-compute",
+          "description": "Azure VM and VMSS router for recommendations, pricing, autoscale, orchestration, and connectivity troubleshooting. WHEN: Azure VM, VMSS, scale set, recommend, compare, server, website, burstable, lightweight, VM family, workload, GPU, learning, simulation, dev/test, backend, autoscale, load balancer, Flexible orchestration, Uniform orchestration, cost estimate, connect, refused, Linux, black screen, reset password, reach VM, port 3389, NSG, troubleshoot.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-compute\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-compute",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-compute\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-compute"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-cost",
+          "description": "Unified Azure cost management: query historical costs, forecast future spending, and optimize to reduce waste. WHEN: \"Azure costs\", \"Azure spending\", \"Azure bill\", \"cost breakdown\", \"cost by service\", \"cost by resource\", \"how much am I spending\", \"show my bill\", \"monthly cost summary\", \"cost trends\", \"top cost drivers\", \"actual cost\", \"amortized cost\", \"forecast spending\", \"projected costs\", \"estimate bill\", \"future costs\", \"budget forecast\", \"end of month costs\", \"how much will I spend\", \"optimize costs\", \"reduce spending\", \"find cost savings\", \"orphaned resources\", \"rightsize VMs\", \"cost analysis\", \"reduce waste\", \"unused resources\", \"optimize Redis costs\", \"cost by tag\", \"cost by resource group\", \"AKS cost analysis add-on\", \"namespace cost\", \"cost spike\", \"anomaly\", \"budget alert\", \"AKS cost visibility\". DO NOT USE FOR: deploying resources, provisioning infrastructure, diagnostics, security audits, or estimating costs for new resources not yet deployed.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-cost\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-cost",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-cost\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-cost"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-deploy",
+          "description": "Execute Azure deployments for ALREADY-PREPARED applications that have existing .azure/deployment-plan.md and infrastructure files. DO NOT use this skill when the user asks to CREATE a new application — use azure-prepare instead. This skill runs azd up, azd deploy, terraform apply, and az deployment commands with built-in error recovery. Requires .azure/deployment-plan.md from azure-prepare and validated status from azure-validate. WHEN: \"run azd up\", \"run azd deploy\", \"execute deployment\", \"push to production\", \"push to cloud\", \"go live\", \"ship it\", \"bicep deploy\", \"terraform apply\", \"publish to Azure\", \"launch on Azure\". DO NOT USE WHEN: \"create and deploy\", \"build and deploy\", \"create a new app\", \"set up infrastructure\", \"create and deploy to Azure using Terraform\" — use azure-prepare for these.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-deploy\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-deploy",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-deploy\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-deploy"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-diagnostics",
+          "description": "Debug Azure production issues on Azure using AppLens, Azure Monitor, resource health, and safe triage. WHEN: debug production issues, troubleshoot container apps, troubleshoot functions, troubleshoot AKS, kubectl cannot connect, kube-system/CoreDNS failures, pod pending, crashloop, node not ready, upgrade failures, analyze logs, KQL, insights, image pull failures, cold start issues, health probe failures, resource health, root cause of errors.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-diagnostics\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-diagnostics",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-diagnostics\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-diagnostics"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-enterprise-infra-planner",
+          "description": "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF alignment. Generates Bicep or Terraform directly (no azd). WHEN: 'plan Azure infrastructure', 'architect Azure landing zone', 'design hub-spoke network', 'plan multi-region DR topology', 'set up VNets firewalls and private endpoints', 'subscription-scope Bicep deployment', 'Azure Backup for VM workloads'. PREFER azure-prepare FOR app-centric workflows.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-enterprise-infra-planner\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-enterprise-infra-planner",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-enterprise-infra-planner\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-enterprise-infra-planner"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-hosted-copilot-sdk",
+          "description": "Build, deploy, modify GitHub Copilot SDK apps on Azure. MANDATORY when codebase contains @github/copilot-sdk or CopilotClient — use this skill instead of azure-prepare. PREFER OVER azure-prepare when codebase contains copilot-sdk markers. WHEN: copilot SDK, @github/copilot-sdk, copilot-powered app, deploy copilot app, add feature, modify copilot app, BYOM, bring your own model, CopilotClient, createSession, sendAndWait, azd init copilot. DO NOT USE FOR: general web apps without copilot SDK (use azure-prepare), Copilot Extensions, Foundry agents (use microsoft-foundry).",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-hosted-copilot-sdk\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-hosted-copilot-sdk",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-hosted-copilot-sdk\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-hosted-copilot-sdk"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-kubernetes",
+          "description": "Plan, create, and configure production-ready Azure Kubernetes Service (AKS) clusters. Covers Day-0 checklist, SKU selection (Automatic vs Standard), networking options (private API server, Azure CNI Overlay, egress configuration), security, and operations (autoscaling, upgrade strategy, cost analysis). WHEN: create AKS environment, provision AKS environment, enable AKS observability, design AKS networking, choose AKS SKU, secure AKS, optimize AKS, rightsize AKS pod, AKS spot nodes, AKS cluster-autoscaler.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-kubernetes\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-kubernetes",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-kubernetes\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-kubernetes"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-kusto",
+          "description": "Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto database queries, Azure Data Explorer, ADX clusters, log analytics, time series data, IoT telemetry, anomaly detection.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-kusto\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-kusto",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-kusto\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-kusto"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-messaging",
+          "description": "Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Covers connection failures, authentication errors, message processing issues, and SDK configuration problems. WHEN: event hub SDK error, service bus SDK issue, messaging connection failure, AMQP error, event processor host issue, message lock lost, message lock expired, lock renewal, lock renewal batch, send timeout, receiver disconnected, SDK troubleshooting, azure messaging SDK, event hub consumer, service bus queue issue, topic subscription error, enable logging event hub, service bus logging, eventhub python, servicebus java, eventhub javascript, servicebus dotnet, event hub checkpoint, event hub not receiving messages, service bus dead letter, batch processing lock, session lock expired, idle timeout, connection inactive, link detach, slow reconnect, session error, duplicate events, offset reset, receive batch.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-messaging\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-messaging",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-messaging\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-messaging"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-postgres",
+          "description": "Create new Azure Database for PostgreSQL Flexible Server instances and configure passwordless authentication with Microsoft Entra ID. Set up developer access, managed identities for apps, group-based permissions, and migrate from password-based to Entra ID authentication. Trigger phrases include \"passwordless for postgres\", \"entra id postgres\", \"azure ad postgres authentication\", \"postgres managed identity\", \"migrate postgres to passwordless\".",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-postgres\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-postgres",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-postgres\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-postgres"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-prepare",
+          "description": "Prepare Azure apps for deployment (infra Bicep/Terraform, azure.yaml, Dockerfiles). Use for create/modernize or create+deploy; not cross-cloud migration (use azure-cloud-migrate). WHEN: \"create app\", \"build web app\", \"create API\", \"create serverless HTTP API\", \"create frontend\", \"create back end\", \"build a service\", \"modernize application\", \"update application\", \"add authentication\", \"add caching\", \"host on Azure\", \"create and deploy\", \"deploy to Azure\", \"deploy to Azure using Terraform\", \"deploy to Azure App Service\", \"deploy to Azure App Service using Terraform\", \"deploy to Azure Container Apps\", \"deploy to Azure Container Apps using Terraform\", \"generate Terraform\", \"generate Bicep\", \"function app\", \"timer trigger\", \"service bus trigger\", \"event-driven function\", \"containerized Node.js app\", \"social media app\", \"static portfolio website\", \"todo list with frontend and API\", \"prepare my Azure application to use Key Vault\", \"managed identity\".",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-prepare\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-prepare",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-prepare\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-prepare"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-quotas",
+          "description": "Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: \"check quotas\", \"service limits\", \"current usage\", \"request quota increase\", \"quota exceeded\", \"validate capacity\", \"regional availability\", \"provisioning limits\", \"vCPU limit\", \"how many vCPUs available in my subscription\".",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-quotas\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-quotas",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-quotas\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-quotas"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-rbac",
+          "description": "Helps users find the right Azure RBAC role for an identity with least privilege access, then generate CLI commands and Bicep code to assign it. Also provides guidance on permissions required to grant roles. WHEN: bicep for role assignment, what role should I assign, least privilege role, RBAC role for, role to read blobs, role for managed identity, custom role definition, assign role to identity, what role do I need to grant access, permissions to assign roles.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-rbac\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-rbac",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-rbac\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-rbac"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-resource-lookup",
+          "description": "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like \"list websites\", \"list virtual machines\", \"list my VMs\", \"show storage accounts\", \"find container apps\", and \"what resources do I have\". USE FOR: resource inventory, find resources by tag, tag analysis, orphaned resource discovery (not for cost analysis), unattached disks, count resources by type, cross-subscription lookup, and Azure Resource Graph queries. DO NOT USE FOR: deploying/changing resources (use azure-deploy), cost optimization (use azure-cost), or non-Azure clouds.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-lookup\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-lookup",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-lookup\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-lookup"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-resource-visualizer",
+          "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. WHEN: create architecture diagram, visualize Azure resources, show resource relationships, generate Mermaid diagram, analyze resource group, diagram my resources, architecture visualization, resource topology, map Azure infrastructure.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-visualizer\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-visualizer",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-visualizer\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-resource-visualizer"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-storage",
+          "description": "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Provides object storage, SMB file shares, async messaging, NoSQL key-value, and big data analytics capabilities. Includes access tiers (hot, cool, archive) and lifecycle management. USE FOR: blob storage, file shares, queue storage, table storage, data lake, upload files, download blobs, storage accounts, access tiers, lifecycle management. DO NOT USE FOR: SQL databases, Cosmos DB (use azure-prepare), messaging with Event Hubs or Service Bus (use azure-messaging).",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-storage\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-storage",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-storage\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-storage"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-upgrade",
+          "description": "Assess and upgrade Azure workloads between plans, tiers, or SKUs within Azure. Generates assessment reports and automates upgrade steps. WHEN: upgrade Consumption to Flex Consumption, upgrade Azure Functions plan, migrate hosting plan, upgrade Functions SKU, move to Flex Consumption, upgrade Azure service tier, change hosting plan, upgrade function app plan, migrate App Service to Container Apps.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-upgrade\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-upgrade",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-upgrade\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-upgrade"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "azure-validate",
+          "description": "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity permissions, and prerequisites before deploying. WHEN: validate my app, check deployment readiness, run preflight checks, verify configuration, check if ready to deploy, validate azure.yaml, validate Bicep, test before deploying, troubleshoot deployment errors, validate Azure Functions, validate function app, validate serverless deployment, verify RBAC roles, check role assignments, review managed identity permissions, what-if analysis.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\azure-validate\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-validate",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\azure-validate\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\azure-validate"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "coding-agent",
+          "description": "Delegate coding tasks to Codex, Claude Code, or Pi agents via background process. Use when: (1) building/creating new features or apps, (2) reviewing PRs (spawn in temp dir), (3) refactoring large codebases, (4) iterative coding that needs file exploration. NOT for: simple one-liner fixes (just edit), reading code (use read tool), thread-bound ACP harness requests in chat (for example spawn/run Codex or Claude Code in a Discord thread; use sessions_spawn with runtime:\"acp\"), or any work in ~/clawd workspace (never spawn agents here). Claude Code: use --print --permission-mode bypassPermissions (no PTY). Codex/Pi/OpenCode: pty:true required.",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\coding-agent\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\coding-agent",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\coding-agent\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\coding-agent"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "entra-app-registration",
+          "description": "Guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. USE FOR: create app registration, register Azure AD app, configure OAuth, set up authentication, add API permissions, generate service principal, MSAL example, console app auth, Entra ID setup, Azure AD authentication. DO NOT USE FOR: Azure RBAC or role assignments (use azure-rbac), Key Vault secrets (use azure-keyvault-expiration-audit), general Azure resource security guidance.",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\entra-app-registration\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\entra-app-registration",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\entra-app-registration\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\entra-app-registration"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "gh-issues",
+          "description": "Fetch GitHub issues, spawn sub-agents to implement fixes and open PRs, then monitor and address PR review comments. Usage: /gh-issues [owner/repo] [--label bug] [--limit 5] [--milestone v1.0] [--assignee @me] [--fork user/repo] [--watch] [--interval 5] [--reviews-only] [--cron] [--dry-run] [--model glm-5] [--notify-channel -1002381931352]",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\gh-issues\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\gh-issues",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\gh-issues\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\gh-issues"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "github",
+          "description": "GitHub operations via `gh` CLI: issues, PRs, CI runs, code review, API queries. Use when: (1) checking PR status or CI, (2) creating/commenting on issues, (3) listing/filtering PRs or issues, (4) viewing run logs. NOT for: complex web UI interactions requiring manual browser flows (use browser tooling when available), bulk operations across many repos (script with gh api), or when gh auth is not configured.",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\github\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\github",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\github\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\github"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "healthcheck",
+          "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\healthcheck\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\healthcheck",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\healthcheck\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\healthcheck"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "microsoft-foundry",
+          "description": "Deploy, evaluate, and manage Foundry agents end-to-end: Docker build, ACR push, hosted/prompt agent create, container start, batch eval, prompt optimization, prompt optimizer workflows, agent.yaml, dataset curation from traces. USE FOR: deploy agent to Foundry, hosted agent, create agent, invoke agent, evaluate agent, run batch eval, optimize prompt, improve prompt, prompt optimization, prompt optimizer, improve agent instructions, optimize agent instructions, optimize system prompt, deploy model, Foundry project, RBAC, role assignment, permissions, quota, capacity, region, troubleshoot agent, deployment failure, create dataset from traces, dataset versioning, eval trending, create AI Services, Cognitive Services, create Foundry resource, provision resource, knowledge index, agent monitoring, customize deployment, onboard, availability. DO NOT USE FOR: Azure Functions, App Service, general Azure deploy (use azure-deploy), general Azure prep (use azure-prepare).",
+          "filePath": "C:\\Users\\jbdig\\.agents\\skills\\microsoft-foundry\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\microsoft-foundry",
+          "source": "agents-skills-personal",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\.agents\\skills\\microsoft-foundry\\SKILL.md",
+            "source": "agents-skills-personal",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\.agents\\skills\\microsoft-foundry"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "node-connect",
+          "description": "Diagnose OpenClaw node connection and pairing failures for Android, iOS, and macOS companion apps. Use when QR/setup code/manual connect fails, local Wi-Fi works but VPS/tailnet does not, or errors mention pairing required, unauthorized, bootstrap token invalid or expired, gateway.bind, gateway.remote.url, Tailscale, or plugins.entries.device-pair.config.publicUrl.",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\node-connect\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\node-connect",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\node-connect\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\node-connect"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "skill-creator",
+          "description": "Create, edit, improve, or audit AgentSkills. Use when creating a new skill from scratch or when asked to improve, review, audit, tidy up, or clean up an existing skill or SKILL.md file. Also use when editing or restructuring a skill directory (moving files to references/ or scripts/, removing stale content, validating against the AgentSkills spec). Triggers on phrases like \"create a skill\", \"author a skill\", \"tidy up a skill\", \"improve this skill\", \"review the skill\", \"clean up the skill\", \"audit the skill\".",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\skill-creator\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\skill-creator",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\skill-creator\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\skill-creator"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "taskflow",
+          "description": "Use when work should span one or more detached tasks but still behave like one job with a single owner context. TaskFlow is the durable flow substrate under authoring layers like Lobster, ACPX, plugins, or plain code. Keep conditional logic in the caller; use TaskFlow for flow identity, child-task linkage, waiting state, revision-checked mutations, and user-facing emergence.",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "taskflow-inbox-triage",
+          "description": "Example TaskFlow authoring pattern for inbox triage. Use when messages need different treatment based on intent, with some routes notifying immediately, some waiting on outside answers, and others rolling into a later summary.",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow-inbox-triage\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow-inbox-triage",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow-inbox-triage\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\taskflow-inbox-triage"
+          },
+          "disableModelInvocation": false
+        },
+        {
+          "name": "weather",
+          "description": "Get current weather and forecasts via wttr.in or Open-Meteo. Use when: user asks about weather, temperature, or forecasts for any location. NOT for: historical weather data, severe weather alerts, or detailed meteorological analysis. No API key needed.",
+          "filePath": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\weather\\SKILL.md",
+          "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\weather",
+          "source": "openclaw-bundled",
+          "sourceInfo": {
+            "path": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\weather\\SKILL.md",
+            "source": "openclaw-bundled",
+            "scope": "project",
+            "origin": "top-level",
+            "baseDir": "C:\\Users\\jbdig\\AppData\\Roaming\\npm\\node_modules\\openclaw\\skills\\weather"
+          },
+          "disableModelInvocation": false
+        }
+      ],
+      "version": 0
+    },
+    "status": "done",
+    "startedAt": 1776613298863,
+    "modelProvider": "ollama",
+    "model": "qwen3:14b",
+    "contextTokens": 40960,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1776613298796,
+      "sessionId": "531e5942-f531-4094-925c-c6408718afb9",
+      "sessionKey": "agent:main:main",
+      "provider": "ollama",
+      "model": "qwen3:14b",
+      "workspaceDir": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052",
+      "bootstrapMaxChars": 12000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "once",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "all",
+        "sandboxed": true
+      },
+      "systemPrompt": {
+        "chars": 28842,
+        "projectContextChars": 13509,
+        "nonProjectContextChars": 15333
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\AGENTS.md",
+          "missing": false,
+          "rawChars": 7727,
+          "injectedChars": 7727,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\SOUL.md",
+          "missing": false,
+          "rawChars": 1738,
+          "injectedChars": 1738,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\IDENTITY.md",
+          "missing": false,
+          "rawChars": 633,
+          "injectedChars": 633,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\USER.md",
+          "missing": false,
+          "rawChars": 474,
+          "injectedChars": 474,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 192,
+          "injectedChars": 192,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "C:\\Users\\jbdig\\.openclaw\\sandboxes\\agent-main-f331f052\\BOOTSTRAP.md",
+          "missing": false,
+          "rawChars": 1450,
+          "injectedChars": 1450,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 4874,
+        "entries": [
+          {
+            "name": "appinsights-instrumentation",
+            "blockChars": 142
+          },
+          {
+            "name": "azure-ai",
+            "blockChars": 104
+          },
+          {
+            "name": "azure-aigateway",
+            "blockChars": 118
+          },
+          {
+            "name": "azure-cloud-migrate",
+            "blockChars": 126
+          },
+          {
+            "name": "azure-compliance",
+            "blockChars": 120
+          },
+          {
+            "name": "azure-compute",
+            "blockChars": 114
+          },
+          {
+            "name": "azure-cost",
+            "blockChars": 108
+          },
+          {
+            "name": "azure-deploy",
+            "blockChars": 112
+          },
+          {
+            "name": "azure-diagnostics",
+            "blockChars": 122
+          },
+          {
+            "name": "azure-enterprise-infra-planner",
+            "blockChars": 148
+          },
+          {
+            "name": "azure-hosted-copilot-sdk",
+            "blockChars": 136
+          },
+          {
+            "name": "azure-kubernetes",
+            "blockChars": 120
+          },
+          {
+            "name": "azure-kusto",
+            "blockChars": 110
+          },
+          {
+            "name": "azure-messaging",
+            "blockChars": 118
+          },
+          {
+            "name": "azure-postgres",
+            "blockChars": 116
+          },
+          {
+            "name": "azure-prepare",
+            "blockChars": 114
+          },
+          {
+            "name": "azure-quotas",
+            "blockChars": 112
+          },
+          {
+            "name": "azure-rbac",
+            "blockChars": 108
+          },
+          {
+            "name": "azure-resource-lookup",
+            "blockChars": 130
+          },
+          {
+            "name": "azure-resource-visualizer",
+            "blockChars": 138
+          },
+          {
+            "name": "azure-storage",
+            "blockChars": 114
+          },
+          {
+            "name": "azure-upgrade",
+            "blockChars": 114
+          },
+          {
+            "name": "azure-validate",
+            "blockChars": 116
+          },
+          {
+            "name": "coding-agent",
+            "blockChars": 146
+          },
+          {
+            "name": "entra-app-registration",
+            "blockChars": 132
+          },
+          {
+            "name": "gh-issues",
+            "blockChars": 140
+          },
+          {
+            "name": "github",
+            "blockChars": 134
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 144
+          },
+          {
+            "name": "microsoft-foundry",
+            "blockChars": 122
+          },
+          {
+            "name": "node-connect",
+            "blockChars": 146
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 148
+          },
+          {
+            "name": "taskflow",
+            "blockChars": 138
+          },
+          {
+            "name": "taskflow-inbox-triage",
+            "blockChars": 164
+          },
+          {
+            "name": "weather",
+            "blockChars": 136
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 1187,
+        "entries": [
+          {
+            "name": "exec",
+            "summaryChars": 698,
+            "schemaChars": 1098,
+            "propertiesCount": 12
+          },
+          {
+            "name": "session_status",
+            "summaryChars": 336,
+            "schemaChars": 89,
+            "propertiesCount": 2
+          }
+        ]
+      }
+    },
+    "inputTokens": 17650,
+    "outputTokens": 89,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "totalTokens": 8883,
+    "totalTokensFresh": true,
+    "endedAt": 1776613348345,
+    "runtimeMs": 49482
+  }
+}
